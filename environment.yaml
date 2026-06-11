@@ -1,0 +1,19 @@
+name: seginfer
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10.18
+  - ipykernel
+  - pip
+  - pip:
+      - matplotlib==3.10.3
+      - netron
+      - numpy==2.2.6
+      - onnx==1.18.0
+      - onnxruntime-gpu==1.22.0         # Change based on CUDA compatibility
+      - opencv-python==4.13.0.92
+      - pycuda==2025.1.1                # Change based on CUDA compatibility
+      - tensorrt==10.4.0                # Change based on CUDA compatibility
+      - tensorrt_cu12_libs==10.4.0      # Change based on CUDA compatibility
+      - tensorrt_cu12_bindings==10.4.0  # Change based on CUDA compatibility
+      - ultralytics==8.3.163
